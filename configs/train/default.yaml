@@ -1,0 +1,7 @@
+max_epochs: 30
+lr: 1e-4
+weight_decay: 1e-2
+warmup_epochs: 2
+label_smoothing: 0.1
+accumulate_grad_batches: 4
+precision: 32

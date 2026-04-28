@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual env
+venv/
+.env
+
+# Data (too large for git)
+data/raw/
+data/processed/
+*.mp4
+*.avi
+*.wav
+
+# Model checkpoints
+outputs/
+checkpoints/
+*.ckpt
+*.pt
+*.pth
+
+# MLflow
+mlruns/
+
+# Hydra
+.hydra/
+
+# Jupyter
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

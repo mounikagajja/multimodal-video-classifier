@@ -1,0 +1,10 @@
+defaults:
+  - model: clip_fusion
+  - data: ucf101
+  - train: default
+  - _self_
+
+project_name: multimodal-video-classifier
+experiment_name: baseline
+seed: 42
+output_dir: outputs

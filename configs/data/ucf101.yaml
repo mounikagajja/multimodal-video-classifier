@@ -1,0 +1,7 @@
+name: ucf101
+data_dir: data/raw/UCF-101
+splits_dir: data/splits
+num_classes: 101
+batch_size: 32
+num_workers: 4
+val_split: 0.15

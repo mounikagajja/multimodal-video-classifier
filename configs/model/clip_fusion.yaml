@@ -1,0 +1,8 @@
+name: clip_fusion
+clip_model: openai/clip-vit-base-patch32
+num_frames: 8
+visual_dim: 512
+text_dim: 512
+fusion_dim: 512
+dropout: 0.3
+freeze_epochs: 3
